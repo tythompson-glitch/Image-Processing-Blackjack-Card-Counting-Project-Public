@@ -49,4 +49,4 @@ If you are interested in each method of the pipeline and the math, feel free to 
 
 
 ## Author
-Tyler Thompson, Davidson College, CSC 364
+Tyler Thompson, Davidson College
